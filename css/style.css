@@ -1,0 +1,165 @@
+:root {
+    --neon-green: #39ff14;
+    --neon-purple: #b829ff;
+    --neon-blue: #00e5ff;
+    --dark-bg: #0a0a12;
+    --dark-panel: #12121e;
+}
+
+body {
+    background: radial-gradient(circle at top, #14141f 0%, #05050a 100%);
+    color: #e6e6f0;
+    font-family: 'Rajdhani', 'Segoe UI', sans-serif;
+    min-height: 100vh;
+}
+
+h1, h2, h3, .brand-font {
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 1px;
+}
+
+/* NAVBAR */
+.navbar-gamer {
+    background: linear-gradient(90deg, #0a0a12, #1a0a2e);
+    border-bottom: 2px solid var(--neon-purple);
+    box-shadow: 0 0 15px rgba(184, 41, 255, 0.5);
+}
+
+.navbar-gamer .navbar-brand {
+    color: var(--neon-green) !important;
+    text-shadow: 0 0 8px var(--neon-green);
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+}
+
+.navbar-gamer .nav-link {
+    color: #d8d8e8 !important;
+    transition: 0.25s;
+}
+
+.navbar-gamer .nav-link:hover {
+    color: var(--neon-blue) !important;
+    text-shadow: 0 0 8px var(--neon-blue);
+}
+
+.site-id-badge {
+    font-size: 0.7rem;
+    color: var(--neon-purple);
+    border: 1px solid var(--neon-purple);
+    border-radius: 4px;
+    padding: 2px 8px;
+    margin-left: 8px;
+}
+
+/* BOTONES GAMER */
+.btn-neon {
+    background: transparent;
+    border: 2px solid var(--neon-green);
+    color: var(--neon-green);
+    font-weight: 700;
+    text-shadow: 0 0 5px var(--neon-green);
+    box-shadow: 0 0 10px rgba(57, 255, 20, 0.4);
+    transition: 0.25s;
+}
+
+.btn-neon:hover {
+    background: var(--neon-green);
+    color: #05050a;
+    box-shadow: 0 0 25px var(--neon-green);
+}
+
+.btn-neon-purple {
+    border: 2px solid var(--neon-purple);
+    color: var(--neon-purple);
+    background: transparent;
+}
+
+.btn-neon-purple:hover {
+    background: var(--neon-purple);
+    color: #05050a;
+    box-shadow: 0 0 25px var(--neon-purple);
+}
+
+/* PANELES / CARDS */
+.card-gamer {
+    background: var(--dark-panel);
+    border: 1px solid rgba(184, 41, 255, 0.4);
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+}
+
+.card-gamer:hover {
+    border-color: var(--neon-blue);
+    box-shadow: 0 0 20px rgba(0, 229, 255, 0.35);
+}
+
+/* FORMULARIOS */
+.form-control-gamer,
+.form-control,
+.form-select {
+    background: #05050a !important;
+    border: 1px solid var(--neon-purple) !important;
+    color: #fff !important;
+}
+
+.form-control-gamer:focus,
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--neon-green) !important;
+    box-shadow: 0 0 10px var(--neon-green) !important;
+}
+
+.invalid-feedback {
+    color: #ff4d6d;
+}
+
+/* HERO */
+.hero-gamer {
+    padding: 80px 0;
+    text-align: center;
+    background: linear-gradient(180deg, rgba(184,41,255,0.08), transparent);
+}
+
+.hero-gamer h1 {
+    font-size: 3rem;
+    color: var(--neon-green);
+    text-shadow: 0 0 20px var(--neon-green);
+}
+
+/* FOOTER */
+.footer-gamer {
+    background: #05050a;
+    border-top: 2px solid var(--neon-purple);
+    color: #8a8aa0;
+    padding: 25px 0;
+    margin-top: 50px;
+}
+
+/* ERROR PAGE */
+.error-code {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 8rem;
+    color: var(--neon-purple);
+    text-shadow: 0 0 30px var(--neon-purple);
+}
+
+/* CHAT */
+.chat-box {
+    background: #05050a;
+    border: 1px solid var(--neon-blue);
+    border-radius: 8px;
+    height: 350px;
+    overflow-y: auto;
+    padding: 15px;
+}
+
+.chat-msg-own {
+    color: var(--neon-green);
+}
+
+.chat-msg-other {
+    color: var(--neon-blue);
+}
+
+a { color: var(--neon-blue); }
+a:hover { color: var(--neon-green); }
